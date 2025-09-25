@@ -220,9 +220,9 @@ if notas_consolidadas is not None:
                     st.success("✅ Processamento concluído com sucesso!")
                     # Cria o botão de download para o arquivo gerado.
                     st.download_button(
-                        label="📥 Baixar Relatório em Excel",
+                        label="📥 Baixar Tabela em Excel",
                         data=excel_data,
-                        file_name="cronograma_desembolso.xlsx",
+                        file_name="matriz_dados.xlsx",
                         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
                     )
                 except Exception as e:
